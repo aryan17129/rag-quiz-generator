@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local vector database
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+
+# Temporary / OS files
+.DS_Store
+Thumbs.db
+*.pdf
