@@ -188,18 +188,3 @@ Then open the local URL printed in the terminal (typically `http://localhost:850
 
 ---
 
-## Screenshots
-
-> Add screenshots of your running application to a `docs/screenshots/` folder and update the image paths below when ready.
-
-### 1. PDF Upload & Document Processing Status
-<!-- ![PDF Upload and Processing Status](docs/screenshots/upload-and-status.png) -->
-*Shows the dark purple SaaS header, sidebar 5-step workflow tracker, drag-and-drop PDF uploader, and green document processing banner.*
-
-### 2. Generated 5-Question Quiz Interface
-<!-- ![Generated Quiz Questions](docs/screenshots/quiz-questions.png) -->
-*Displays the 5 individual MCQ cards with purple-highlighted radio selections and hidden server-side answer keys prior to submission.*
-
-### 3. Quiz Evaluation & Results Panel
-<!-- ![Quiz Evaluation Results](docs/screenshots/quiz-results.png) -->
-*Displays the post-submission `Your Results` trophy card (score out of 5, percentage, correct/incorrect counts, performance label, and `Retake Quiz`) alongside green/red option highlights, explanations, and source page citations.*
